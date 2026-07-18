@@ -1,0 +1,99 @@
+
+HTML
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - JobPrep BD</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f7fa;
+}
+
+.register-box{
+    width:330px;
+    background:#fff;
+    margin:50px auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+h2{
+    text-align:center;
+    color:#0d6efd;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#084298;
+}
+
+p{
+    text-align:center;
+    margin-top:15px;
+}
+
+a{
+    text-decoration:none;
+    color:#0d6efd;
+}
+</style>
+
+</head>
+<body>
+
+<div class="register-box">
+
+<h2>রেজিস্ট্রেশন</h2>
+
+<form>
+
+<input type="text" placeholder="আপনার নাম" required>
+
+<input type="email" placeholder="ইমেইল" required>
+
+<input type="password" placeholder="পাসওয়ার্ড" required>
+
+<input type="password" placeholder="পাসওয়ার্ড নিশ্চিত করুন" required>
+
+<button type="submit">অ্যাকাউন্ট তৈরি করুন</button>
+
+</form>
+
+<p>আগে থেকেই অ্যাকাউন্ট আছে?
+<a href="login.html">লগইন করুন</a></p>
+
+</div>
+
+</body>
+</html>
+এরপর login.html-এ এই লাইনটি থাকবে:
+HTML
+<a href="register.html">রেজিস্ট্রেশন করুন</a>
+এবং register.html-এ থাকবে:
+HTML
+<a href="login.html">লগইন করুন</a>
